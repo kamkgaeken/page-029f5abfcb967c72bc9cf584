@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cn.henglanjob.cn/sitemap.xml
